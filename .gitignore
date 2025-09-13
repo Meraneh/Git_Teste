@@ -1,5 +1,4 @@
 # Liste des dossiers / fichiers qui seront ignorés par Git
-
 .classpath
 .project
 bin/
